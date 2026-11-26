@@ -1,0 +1,5 @@
+Dependências de terceiros vendorizadas e embutidas no HTML:
+
+- SheetJS Community Edition 0.18.5 — xlsx.full.min.js; Apache-2.0, ver LICENSE-APACHE-2.0.txt.
+- jsPDF 2.5.1 — jspdf.umd.min.js; MIT, ver cabeçalho do arquivo.
+- jsPDF AutoTable 3.8.2 — jspdf.plugin.autotable.min.js; MIT, ver cabeçalho do arquivo e LICENSE-AUTOTABLE.txt.

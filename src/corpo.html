@@ -1,0 +1,50 @@
+<header class="topo">
+  <span class="marca">Nota Diária</span>
+  <span class="subtitulo">Controle diário de DANFEs · Demo</span>
+</header>
+<div class="estrutura">
+  <aside class="lateral" aria-label="Arquivos, telas do painel, filtros e exportação">
+    <section class="bloco-lateral">
+      <span class="rotulo" id="rotuloArquivos">Arquivos das consultas</span>
+      <div class="soltar" id="soltar" aria-labelledby="rotuloArquivos">
+        <button type="button" class="btn primario" id="btnCarregar">Carregar arquivos</button>
+        <span class="dica" id="dicaSoltar">ou arraste os dois arquivos aqui</span>
+        <input type="file" id="entradaArquivos" accept=".xlsx" multiple hidden>
+      </div>
+      <button type="button" class="btn secundario" id="btnExemplo">Carregar dados de exemplo</button>
+      <div class="campo">
+        <span class="rotulo">Notas</span>
+        <span class="valor-campo" id="arqNotas">não carregado</span>
+        <span class="leitura" id="leituraNotas" aria-live="polite" hidden></span>
+      </div>
+      <div class="campo">
+        <span class="rotulo">Requisições</span>
+        <span class="valor-campo" id="arqReqs">não carregado</span>
+        <span class="leitura" id="leituraReqs" aria-live="polite" hidden></span>
+      </div>
+    </section>
+    <section class="bloco-lateral" id="blocoTelas" hidden>
+      <span class="rotulo" id="rotuloTelas">Telas do painel</span>
+      <nav class="abas" id="abas" role="tablist" aria-orientation="vertical" aria-labelledby="rotuloTelas"><span class="indicador" id="indicador" aria-hidden="true"></span></nav>
+    </section>
+    <section class="bloco-lateral">
+      <label class="campo">
+        <span class="rotulo">Data de referência</span>
+        <input type="date" id="dataRef" required>
+      </label>
+    </section>
+    <section class="bloco-lateral" id="campoFiltro" hidden>
+      <span class="rotulo" id="rotuloFiltro">Classificação</span>
+      <div class="filtro" id="filtro" role="group" aria-labelledby="rotuloFiltro"></div>
+    </section>
+    <section class="bloco-lateral bloco-exportar">
+      <span class="rotulo" id="rotuloExportar">Exportar a tela aberta</span>
+      <div class="botoes" role="group" aria-labelledby="rotuloExportar">
+        <button type="button" class="btn secundario" id="btnExcel" title="Exportar a tela aberta em Excel" disabled>Excel</button>
+        <button type="button" class="btn secundario" id="btnPdf" title="Exportar a tela aberta em PDF" disabled>PDF</button>
+      </div>
+      <span class="status-exportar" id="statusExportar" role="status"></span>
+    </section>
+  </aside>
+  <main id="conteudo"></main>
+</div>
